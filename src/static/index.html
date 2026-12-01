@@ -19,6 +19,28 @@
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
         </div>
+        <template id="activity-card-template">
+          <article class="activity-card">
+            <h4 data-field="name"></h4>
+            <p data-field="description"></p>
+            <p><strong>Schedule:</strong> <span data-field="schedule"></span></p>
+            <p><strong>Availability:</strong> <span data-field="availability"></span></p>
+            <section class="participants-section">
+              <h5>Participants</h5>
+              <ul class="participants-list"></ul>
+            </section>
+          </article>
+        </template>
+        <template id="participant-item-template">
+          <li class="participant-item">
+            <span class="participant-email"></span>
+            <button class="participant-remove" type="button">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                <path d="M4 7h16M10 11v6m4-6v6M5 7l1 14h12l1-14M9 7V4h6v3" />
+              </svg>
+            </button>
+          </li>
+        </template>
       </section>
 
       <section id="signup-container">
